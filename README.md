@@ -3,27 +3,77 @@
 
 ## Overview
 
-This repository contains projects completed during my
-Data Science internship at CodSoft.
+This repository contains data science projects
+completed during my internship at CodSoft.
 
-The internship focused on applying data science and
-machine learning techniques to practical problems,
-including data preprocessing, exploratory data analysis,
-predictive modelling and model evaluation.
-
-## Objectives
-
-- Develop practical data science skills
-- Perform data cleaning and preprocessing
-- Analyse and visualise datasets
-- Implement machine learning models
-- Evaluate model performance
-- Interpret experimental results
+The projects explore supervised machine learning,
+exploratory data analysis, classification, regression,
+feature engineering and model evaluation.
 
 ## Projects
 
-Individual project folders contain the source code,
-notebooks and relevant documentation.
+### 1. Titanic Survival Prediction
+
+A binary classification project that predicts
+passenger survival using demographic and
+travel-related attributes.
+
+Methodology:
+
+- Exploratory data analysis
+- Missing-value handling
+- Categorical feature encoding
+- Logistic Regression
+- Train-test evaluation
+
+The original experiment recorded approximately
+79.48% test accuracy.
+
+### 2. IMDb Movie Rating Prediction
+
+A regression project using Indian movie data
+to explore relationships between movie
+characteristics and audience ratings.
+
+Features include:
+
+- Release year
+- Duration
+- Number of votes
+- Genre
+- Director
+- Cast information
+
+Models implemented:
+
+- Linear Regression
+- Random Forest Regressor
+
+The original implementation uses target-based
+feature encoding before dataset splitting.
+This introduces potential data leakage and
+requires correction before the results can
+be considered reliable.
+
+### 3. Advertising Sales Prediction
+
+A regression project exploring the relationship
+between advertising expenditure and sales.
+
+Features include advertising expenditure
+across television, radio and newspaper channels.
+
+Algorithm:
+
+- Linear Regression
+
+Original experimental results:
+
+| Metric | Value |
+|---|---:|
+| Mean Absolute Error | 1.275 |
+| Mean Squared Error | 2.908 |
+| R-squared | 0.906 |
 
 ## Technologies Used
 
@@ -33,24 +83,29 @@ notebooks and relevant documentation.
 - Scikit-learn
 - Matplotlib
 - Seaborn
+- Plotly
 - Jupyter Notebook
 
-## Methodology
+## Key Learning Outcomes
 
-1. Data collection and exploration
-2. Data cleaning and preprocessing
-3. Exploratory data analysis
-4. Feature engineering
-5. Model development
-6. Model evaluation
-7. Results and interpretation
+- Data cleaning and preprocessing
+- Exploratory data analysis
+- Classification and regression
+- Feature engineering
+- Statistical model evaluation
+- Identification of data leakage risks
 
-## Learning Outcomes
+## Project Files
 
-- Practical understanding of machine learning workflows
-- Data preprocessing and feature engineering
-- Statistical analysis and data visualisation
-- Predictive model development and evaluation
+The source notebooks and available datasets are
+provided inside the downloadable project archive.
+
+## Limitations
+
+- Some preprocessing operations require improvement.
+- Certain datasets must be obtained separately.
+- Additional validation and hyperparameter tuning
+  could improve the experimental methodology.
 
 ## Author
 
@@ -58,6 +113,4 @@ Rana Nandy
 
 B.Tech in Computer Science and Engineering
 
-SRM Institute of Science and Technology (SRMIST)
-
-GitHub: https://github.com/rana0378
+SRM Institute of Science and Technology
